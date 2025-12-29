@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gantt Chart Proyek Platform Booking Hotel</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+        th { background-color: #f4f4f4; }
+        .month { background-color: #e8f4fc; }
+        .task { text-align: left; }
+        .done { background-color: #c6efce; } /* Hijau */
+        .progress { background-color: #ffeb9c; } /* Kuning */
+        .pending { background-color: #f8f8f8; } /* Abu-abu */
+        .phase { background-color: #d9e1f2; font-weight: bold; }
+        .week { width: 15px; height: 20px; display: inline-block; margin: 1px; }
+        .week-done { background-color: #00b050; }
+        .week-progress { background-color: #ffc000; }
+        .week-pending { background-color: #d9d9d9; }
+        .legend { margin-top: 20px; display: flex; gap: 20px; }
+        .legend-item { display: flex; align-items: center; gap: 5px; }
+    </style>
+</head>
+<body>
+    <h2>📅 GANTT CHART - PROYEK PLATFORM BOOKING HOTEL</h2>
+    <p><strong>Timeline:</strong> 5 Bulan (20 Minggu) | <strong>Tim:</strong> 3-4 orang</p>
+    
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Fase / Task</th>
+            <th>PIC</th>
+            <th>Durasi</th>
+            <th colspan="4" class="month">Bulan 1</th>
+            <th colspan="4" class="month">Bulan 2</th>
+            <th colspan="4" class="month">Bulan 3</th>
+            <th colspan="4" class="month">Bulan 4</th>
+            <th colspan="4" class="month">Bulan 5</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>M1</td><td>M2</td><td>M3</td><td>M4</td>
+            <td>M5</td><td>M6</td><td>M7</td><td>M8</td>
+            <td>M9</td><td>M10</td><td>M11</td><td>M12</td>
+            <td>M13</td><td>M14</td><td>M15</td><td>M16</td>
+            <td>M17</td><td>M18</td><td>M19</td><td>M20</td>
+            <td></td>
+        </tr>
+        <!-- FASE 1: ANALISIS & DESAIN -->
+        <tr class="phase">
+            <td>1</td>
+            <td class="task">ANALISIS & DESAIN</td>
+            <td>PM, UI/UX</td>
+            <td>2 minggu</td>
+            <td colspan="2" class="done">
+                <div class="week week-done"></div>
+                <div class="week week-done"></div>
+            </td>
+            <td colspan="18"></td>
+            <td>Selesai</td>
+        </tr>
+        <tr class="done">
+            <td>2</td>
+            <td class="task">Finalisasi Requirement & Scope</td>
+            <td>PM</td>
+            <td>1 minggu</td>
+            <td class="done">
+                <div class="week week-done"></div>
+            </td>
+            <td colspan="19"></td>
+            <td>Selesai</td>
+        </tr>
+        <tr class="done">
+            <td>3</td>
+            <td class="task">Desain Database & UI/UX</td>
+            <td>UI/UX</td>
+            <td>1 minggu</td>
+            <td></td>
+            <td class="done">
+                <div class="week week-done"></div>
+            </td>
+            <td colspan="18"></td>
+            <td>Selesai</td>
+        </tr>
+        
+        <!-- FASE 2: PENGEMBANGAN INTI -->
+        <tr class="phase">
+            <td>4</td>
+            <td class="task">PENGEMBANGAN INTI</td>
+            <td>Tim Dev</td>
+            <td>10 minggu</td>
+            <td colspan="2"></td>
+            <td colspan="8" class="progress">
+                <div class="week week-progress"></div>
+                <div class="week week-progress"></div>
+                <div class="week week-progress"></div>
+                <div class="week week-progress"></div>
+                <div class="week week-progress"></div>
+                <div class="week week-progress"></div>
+                <div class="week week-progress"></div>
+                <div class="week week-progress"></div>
+            </td>
+            <td colspan="10" class="pending"></td>
+            <td>Berjalan</td>
+        </tr>
+        <tr class="done">
+            <td>5</td>
+            <td class="task">Setup Environment & Backend</td>
+            <td>Full-Stack</td>
+            <td>1 minggu</td>
+            <td></td>
+            <td></td>
+            <td class="done">
+                <div class="week week-done"></div>
+            </td>
+            <td colspan="17"></td>
+            <td>Selesai</td>
+        </tr>
+        <tr class="done">
+            <td>6</td>
+            <td class="task">Modul Akun & Autentikasi</td>
+            <td>Full-Stack</td>
+            <td>1 minggu</td>
+            <td colspan="2"></td>
+            <td></td>
+            <td class="done">
+                <div class="week week-done"></div>
+            </td>
+            <td colspan="16"></td>
+            <td>Selesai</td>
+        </tr>
+        <tr class="progress">
+            <td>7</td>
+            <td class="task">Modul Hotel & Kamar (CRUD)</td>
+            <td>Backend</td>
+            <td>2 minggu</td>
+            <td colspan="3"></td>
+            <td colspan="2" class="progress">
+                <div class="week week-progress"></div>
+                <div class="week week-progress"></div>
+            </td>
+            <td colspan="15"></td>
+            <td>Berjalan</td>
+        </tr>
+        <tr class="pending">
+            <td>8</td>
+            <td class="task">Modul Pencarian & Ketersediaan</td>
+            <td>Backend</td>
+            <td>2 minggu</td>
+            <td colspan="5"></td>
+            <td colspan="2" class="pending">
+                <div class="week week-pending"></div>
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="13"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>9</td>
+            <td class="task">Modul Booking Engine</td>
+            <td>Full-Stack</td>
+            <td>2 minggu</td>
+            <td colspan="7"></td>
+            <td colspan="2" class="pending">
+                <div class="week week-pending"></div>
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="11"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>10</td>
+            <td class="task">Integrasi Payment Gateway</td>
+            <td>Full-Stack</td>
+            <td>2 minggu</td>
+            <td colspan="9"></td>
+            <td colspan="2" class="pending">
+                <div class="week week-pending"></div>
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="9"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>11</td>
+            <td class="task">Modul Review & Rating</td>
+            <td>Frontend</td>
+            <td>1 minggu</td>
+            <td colspan="11"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="8"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>12</td>
+            <td class="task">Dashboard Admin Hotel</td>
+            <td>Frontend</td>
+            <td>2 minggu</td>
+            <td colspan="12"></td>
+            <td colspan="2" class="pending">
+                <div class="week week-pending"></div>
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="6"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>13</td>
+            <td class="task">Dashboard Super Admin</td>
+            <td>Full-Stack</td>
+            <td>1 minggu</td>
+            <td colspan="14"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="5"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        
+        <!-- FASE 3: TESTING & QA -->
+        <tr class="phase">
+            <td>14</td>
+            <td class="task">TESTING & QA</td>
+            <td>PM, Dev</td>
+            <td>3 minggu</td>
+            <td colspan="15"></td>
+            <td colspan="3" class="pending">
+                <div class="week week-pending"></div>
+                <div class="week week-pending"></div>
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="2"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>15</td>
+            <td class="task">Testing Fungsi Dasar</td>
+            <td>PM</td>
+            <td>1 minggu</td>
+            <td colspan="15"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="4"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>16</td>
+            <td class="task">Testing Alur Lengkap & Keamanan</td>
+            <td>PM</td>
+            <td>1 minggu</td>
+            <td colspan="16"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="3"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>17</td>
+            <td class="task">Perbaikan Bug (UAT)</td>
+            <td>Tim Dev</td>
+            <td>1 minggu</td>
+            <td colspan="17"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="2"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        
+        <!-- FASE 4: DEPLOYMENT & LAUNCH -->
+        <tr class="phase">
+            <td>18</td>
+            <td class="task">DEPLOYMENT & LAUNCH</td>
+            <td>PM, Dev</td>
+            <td>3 minggu</td>
+            <td colspan="18"></td>
+            <td colspan="2" class="pending">
+                <div class="week week-pending"></div>
+                <div class="week week-pending"></div>
+            </td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>19</td>
+            <td class="task">Setup Server Production</td>
+            <td>Full-Stack</td>
+            <td>1 minggu</td>
+            <td colspan="18"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td colspan="1"></td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>20</td>
+            <td class="task">Migrasi Data & Deployment</td>
+            <td>Full-Stack</td>
+            <td>1 minggu</td>
+            <td colspan="19"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>21</td>
+            <td class="task">Dokumentasi & Final Check</td>
+            <td>PM</td>
+            <td>1 minggu</td>
+            <td colspan="20"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td>Belum Mulai</td>
+        </tr>
+        <tr class="pending">
+            <td>22</td>
+            <td class="task">Soft Launch</td>
+            <td>PM</td>
+            <td>1 minggu</td>
+            <td colspan="21"></td>
+            <td class="pending">
+                <div class="week week-pending"></div>
+            </td>
+            <td>Belum Mulai</td>
+        </tr>
+    </table>
+    
+    <div class="legend">
+        <div class="legend-item">
+            <div class="week week-done"></div> <span>Selesai/Done</span>
+        </div>
+        <div class="legend-item">
+            <div class="week week-progress"></div> <span>Sedang Berjalan/Progress</span>
+        </div>
+        <div class="legend-item">
+            <div class="week week-pending"></div> <span>Belum Mulai/Pending</span>
+        </div>
+        <div class="legend-item">
+            <div style="background-color: #d9e1f2; width: 20px; height: 20px;"></div>
+            <span>Fase Utama/Phase</span>
+        </div>
+    </div>
+    
+    <p><strong>Keterangan:</strong> M1 = Minggu ke-1, M2 = Minggu ke-2, dst.</p>
+</body>
+</html>
